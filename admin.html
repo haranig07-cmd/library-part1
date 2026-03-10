@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Admin Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+        
+        .dashboard {
+            display: flex;
+            height: 100vh;
+        }
+        
+        .sidebar {
+            width: 230px;
+            background: #311b92;
+            color: white;
+            padding: 20px;
+        }
+        
+        .sidebar h2 {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+        
+        .sidebar a:hover {
+            background: #512da8;
+            padding-left: 18px;
+        }
+        
+        .main-content {
+            flex: 1;
+            background: #f4f6fb;
+        }
+        
+        header {
+            background: white;
+            text-align: center;
+            padding: 15px;
+        }
+        
+        header img {
+            height: 70px;
+        }
+        
+        header h1 {
+            margin: 10px 0 0;
+            color: #ef6c00;
+        }
+        
+        header h1 {
+            color: #4a148c;
+        }
+        
+        .cards {
+            padding: 30px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+        
+        .card {
+            background: white;
+            padding: 40px;
+            text-align: center;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #6a1b9a;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            transition: 0.4s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+            background: #f3e5f5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <div class="sidebar">
+            <h2>Admin Panel</h2>
+
+            <a href="create.html">Create Account</a>
+            <a href="update.html">Update Account</a>
+            <a href="delete.html">Delete Account</a>
+            <a href="assign.html">Assign Roles</a>
+            <a href="view.html">View Records</a>
+            <a href="report.html">Generate Reports</a>
+            <a href="backup.html">Backup & Restore</a>
+            <a href="role.html">Logout</a>
+        </div>
+
+        <div class="main-content">
+
+            <header>
+                <img src="Vemu.jpg">
+                <h1>Department Library Management System</h1>
+            </header>
+
+            <div class="cards">
+
+                <div class="card"><a href="create.html">Create User Account</a></div>
+                <div class="card"><a href="update.html">Update User Account</a></div>
+                <div class="card"><a href="delete.html">Delete User Account</a></div>
+                <div class="card"><a href="assign.html">Assign Roles</a></div>
+                <div class="card"><a href="view.html">View Library Records</a></div>
+                <div class="card"><a href="report.html">Generate Reports</a></div>
+                <div class="card"><a href="backup.html">Backup Database</a></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

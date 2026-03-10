@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Delete Account</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(135deg, #84fab0, #8fd3f4);
+        }
+        
+        header {
+            background: white;
+            text-align: center;
+            padding: 15px;
+        }
+        
+        header img {
+            height: 70px;
+        }
+        
+        header h1 {
+            margin: 10px 0 0;
+            color: #c62828;
+        }
+        
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: calc(100vh - 120px);
+            gap: 40px;
+        }
+        
+        .image-box img {
+            width: 250px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .box {
+            background: white;
+            padding: 35px;
+            width: 400px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        h2 {
+            text-align: center;
+            color: #c62828;
+        }
+        
+        label {
+            display: block;
+            margin-top: 15px;
+        }
+        
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background: #c62828;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        button:hover {
+            background: #e53935;
+            transform: scale(1.05);
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <img src="Vemu.jpg">
+        <h1>Department Library Management System</h1>
+    </header>
+
+    <div class="container">
+
+        <div class="image-box">
+            <img src="delete.jpg">
+        </div>
+
+        <div class="box">
+            <h2>Delete Account</h2>
+
+            <form action="submit.html" method="post">
+                <label>Username</label>
+                <input type="text" required>
+                <label>User ID</label>
+                <input type="text" required>
+                <label>Reason for deletion</label>
+                <input type="text" required>
+                <select>
+                    <option>Inactivity</option>
+                    <option>User Request</option>
+                    <option>Violation of Terms</option>
+                    <option>Other</option>
+                </select>
+                <button>Delete Account</button>
+
+            </form>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Update Account</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(135deg, #ff9a9e, #a18cd1);
+            margin-top: 40px;
+        }
+        
+        header {
+            background: white;
+            text-align: center;
+            padding: 15px;
+        }
+        
+        header img {
+            height: 70px;
+        }
+        
+        header h1 {
+            color: #4a148c;
+            margin: 10px 0 0;
+        }
+        
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: calc(100vh - 120px);
+            gap: 40px;
+        }
+        
+        .image-box img {
+            width: 350px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .box {
+            background: white;
+            padding: 35px;
+            width: 400px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        h2 {
+            text-align: center;
+            color: #4a148c;
+        }
+        
+        label {
+            display: block;
+            margin-top: 12px;
+        }
+        
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background: #6a1b9a;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        button:hover {
+            background: #ab47bc;
+            transform: scale(1.05);
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <img src="Vemu.jpg">
+        <h1>Department Library Management System</h1>
+    </header>
+
+    <div class="container">
+
+        <div class="image-box">
+            <img src="update.jpg">
+        </div>
+
+        <div class="box">
+            <h2>Update Account</h2>
+
+            <form action="submit.html" method="post">
+
+                <label>User ID</label>
+                <input type="text" required>
+
+                <label>New Email</label>
+                <input type="email">
+
+                <label>New Password</label>
+                <input type="password">
+
+                <button>Update Account</button>
+
+            </form>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

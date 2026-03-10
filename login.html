@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Library Management Login</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+        
+        .header {
+            background: white;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        .header img {
+            height: 80px;
+        }
+        
+        .header h1 {
+            color: #333;
+            margin-top: 10px;
+        }
+        
+        nav {
+            background: #5a67d8;
+            padding: 12px;
+            text-align: center;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        
+        nav a:hover {
+            color: #ffd700;
+        }
+        
+        .container {
+            width: 85%;
+            margin: 40px auto;
+            display: flex;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        .left {
+            flex: 1;
+            background: #f3f6ff;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .left img {
+            width: 90%;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            transition: 0.4s;
+        }
+        
+        .left img:hover {
+            transform: scale(1.05);
+        }
+        
+        .left h2 {
+            color: #5a67d8;
+            margin-bottom: 15px;
+        }
+        
+        .left p {
+            color: #444;
+            line-height: 1.6;
+        }
+        
+        .right {
+            flex: 1;
+            padding: 40px;
+            background: linear-gradient(135deg, #eef2ff, #ffffff);
+        }
+        
+        .right h2 {
+            text-align: center;
+            color: #5a67d8;
+            margin-bottom: 25px;
+        }
+        
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+        
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            transition: 0.3s;
+        }
+        
+        input:focus {
+            border-color: #5a67d8;
+            transform: scale(1.03);
+            outline: none;
+        }
+        
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            background: #5a67d8;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        button:hover {
+            background: #764ba2;
+            transform: scale(1.05);
+        }
+        
+        .extra {
+            text-align: center;
+            margin-top: 15px;
+        }
+        
+        .extra a {
+            text-decoration: none;
+            color: #5a67d8;
+        }
+        
+        .extra a:hover {
+            color: #764ba2;
+        }
+        
+        .home-link {
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .home-link a {
+            text-decoration: none;
+            background: #ffd369;
+            color: #0f2027;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        
+        .home-link a:hover {
+            background: white;
+            transform: scale(1.08);
+        }
+        
+        .footer {
+            background: #0f2027;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+        
+        * {
+            transition: 0.3s;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="header">
+        <img src="Vemu.jpg" alt="College Logo">
+        <h1>Department Library Management System</h1>
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="help.html">Help</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="left">
+
+            <img src="log.jpg" alt="Library Image">
+
+            <h2>Welcome to Our Library</h2>
+
+            <p>
+                Our Library Management System helps students and faculty to search books, manage borrowing records, and access learning resources easily. Login to explore digital library services and academic materials anytime.
+            </p>
+
+        </div>
+
+        <div class="right">
+
+            <h2>Login Account</h2>
+
+            <form action="role.html">
+
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Enter Username" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter Password" required>
+
+                <button type="submit">Login</button>
+
+                <div class="extra">
+                    <a href="forgot.html">Forgot Password?</a>
+                </div>
+
+            </form>
+
+            <div class="home-link">
+                <a href="index.html">Back to Home</a>
+            </div>
+
+        </div>
+
+    </div>
+    <footer class="footer">
+        <p>© 2026 Department Library Management System</p>
+        <p>Developed for Academic Project</p>
+    </footer>
+
+</body>
+
+</html>

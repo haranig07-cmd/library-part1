@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>View Library Records</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(135deg, #43cea2, #185a9d)
+        }
+        
+        header {
+            background: white;
+            text-align: center;
+            padding: 15px;
+        }
+        
+        header img {
+            height: 70px;
+        }
+        
+        header h1 {
+            margin: 10px 0 0;
+            color: #ef6c00;
+        }
+        
+        header h1 {
+            color: #4a148c;
+            margin: 10px 0
+        }
+        
+        .container {
+            width: 90%;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3)
+        }
+        
+        .section {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 25px;
+            align-items: center
+        }
+        
+        .section img {
+            width: 200px;
+            height: 130px;
+            border-radius: 8px;
+            object-fit: cover
+        }
+        
+        .section p {
+            font-size: 16px
+        }
+        
+        h2 {
+            text-align: center;
+            color: #185a9d
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px
+        }
+        
+        th,
+        td {
+            padding: 12px;
+            border: 1px solid #ccc;
+            text-align: center
+        }
+        
+        th {
+            background: #185a9d;
+            color: white
+        }
+        
+        tr:hover {
+            background: #e3f2fd
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="Vemu.jpg">
+        <h1>Department Library Management System</h1>
+    </header>
+
+    <div class="container">
+
+        <h2>Library Records Overview</h2>
+
+        <div class="section">
+            <img src="view.jpg">
+            <p>The admin can monitor all available books, issued books, returned books and user activities through this records section. This helps maintain transparency and proper tracking of library resources.</p>
+        </div>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Books Issued</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Rahul</td>
+                <td>Student</td>
+                <td>2</td>
+                <td>Active</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Anita</td>
+                <td>Librarian</td>
+                <td>0</td>
+                <td>Active</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Kiran</td>
+                <td>Student</td>
+                <td>1</td>
+                <td>Returned</td>
+            </tr>
+
+            <tr>
+                <td>104</td>
+                <td>Admin</td>
+                <td>Admin</td>
+                <td>-</td>
+                <td>Authorized</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Forgot Password</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        
+        .forgot-box {
+            background: white;
+            padding: 40px;
+            width: 350px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+        
+        .forgot-box h2 {
+            color: #5a67d8;
+            margin-bottom: 20px;
+        }
+        
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 15px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #5a67d8;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        button:hover {
+            background: #764ba2;
+            transform: scale(1.05);
+        }
+        
+        .back {
+            margin-top: 15px;
+        }
+        
+        .back a {
+            text-decoration: none;
+            color: #5a67d8;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="forgot-box">
+
+        <h2>Reset Password</h2>
+
+        <form action="submit.html">
+
+            <input type="email" placeholder="Enter Registered Email" required>
+
+            <button type="submit">Send Reset Link</button>
+
+        </form>
+
+        <div class="back">
+            <a href="login.html">← Back to Login</a>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
